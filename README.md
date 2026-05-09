@@ -24,7 +24,7 @@ This means the theoretical accuracy ceiling is **~48–50%**, not the 87% the co
 
 ## Pipeline
 
-![Pipeline](report/pipeline_workflow.svg)
+![Pipeline](report/spotify_genre_pipeline_workflow.svg)
 
 ---
 
