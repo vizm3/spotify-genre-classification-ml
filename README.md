@@ -206,8 +206,8 @@ The complete technical report covering dataset analysis, pipeline decisions, all
 ## Author
 
 **P. Anand Mahadev**  
-Kaggle: [your-kaggle-profile](https://www.kaggle.com/anandmahadevpenumudi)  
-LinkedIn: [your-linkedin](https://www.linkedin.com/in/anand-mahadev-penumudi)
+Kaggle: [kaggle-Me-Here](https://www.kaggle.com/anandmahadevpenumudi)  
+LinkedIn: [Connect@linkedin](https://www.linkedin.com/in/anand-mahadev-penumudi)
 
 ---
 
