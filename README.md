@@ -178,8 +178,7 @@ Ceiling math:
   Theoretical ceiling      ≈  48.7%
 ```
 
-Scores above 60% on this competition likely use external artist-genre databases  
-or raw audio waveforms — information not present in the CSV.
+Scores above 60% on this competition likely use external artist-genre databases or raw audio waveforms — information not present in the CSV.
 
 ---
 
